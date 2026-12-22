@@ -1,6 +1,6 @@
 module agola.io/agola
 
-go 1.22.0
+go 1.23.0
 
 require (
 	ariga.io/atlas v0.12.0
@@ -41,7 +41,7 @@ require (
 	github.com/xanzy/go-gitlab v0.112.0
 	go.starlark.net v0.0.0-20240925182052-1207426daebd
 	golang.org/x/crypto v0.28.0
-	golang.org/x/oauth2 v0.23.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.8.0
 	gopkg.in/yaml.v3 v3.0.1
 	gotest.tools v2.2.0+incompatible
